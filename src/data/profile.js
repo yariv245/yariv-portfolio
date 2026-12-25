@@ -2,8 +2,8 @@
 
 export const profile = {
   name: 'Yariv Menachem',
-  headline: 'Backend & AI Engineer',
-  stackLine: '.NET · Python · Java · LLM Agents',
+  headline: 'Software Engineer · Backend & AI',
+  stackLine: 'C#/.NET · Java · Python · LLM Agents',
   location: 'Rishon LeZion, Israel',
   email: 'yariv220895@gmail.com',
   phone: '+972-52-459-4598',
@@ -12,7 +12,7 @@ export const profile = {
   github: 'https://github.com/yariv245',
   resumePdf: 'resume.pdf',
   summary:
-    'Backend engineer who builds with AI: 5+ years of production services in C#/.NET, Python and Java, multi-agent development workflows, and LLM-powered products shipped end to end.',
+    'Software Engineer (B.Sc. Computer Science) with 5+ years building backend microservices in C#/.NET, Java and Python, and agentic AI with LLM agents, RAG and MCP.',
   about: [
     'I build backend services that have to keep working when the systems around them do not: booking flows that depend on external suppliers, cancellations that touch several systems at once, and data pipelines that a bank has to accept.',
     'Most of my production work is in C#/.NET today, after three years of Java and Spring Boot microservices and a year of Python and FastAPI as a freelancer.',
@@ -21,26 +21,26 @@ export const profile = {
 };
 
 export const skills = [
-  { group: 'Languages', icon: 'code', items: ['C#', 'Java', 'Python', 'SQL', 'JavaScript'] },
+  { group: 'Languages', icon: 'code', items: ['C#', 'Java', 'Python', 'SQL', 'JavaScript', 'TypeScript'] },
   {
-    group: 'Backend',
+    group: 'Backend & Web',
     icon: 'server',
-    items: ['.NET 8+', '.NET Framework', 'Spring Boot', 'Hibernate / JPA', 'FastAPI', 'Microservices', 'Event-driven / Saga'],
+    items: ['.NET 8', '.NET Framework', 'Spring Boot', 'Hibernate / JPA', 'FastAPI', 'React', 'REST APIs', 'Microservices', 'Event-driven / Saga', 'Messaging (Service Bus, SQS)'],
   },
   {
-    group: 'Data',
+    group: 'Databases',
     icon: 'database',
-    items: ['PostgreSQL', 'MSSQL', 'Redis', 'Neo4j', 'Elasticsearch', 'Qdrant'],
+    items: ['PostgreSQL', 'MSSQL', 'MongoDB', 'Redis', 'Elasticsearch', 'Neo4j', 'Qdrant'],
   },
   {
     group: 'Cloud & DevOps',
     icon: 'cloud',
-    items: ['Azure Service Bus', 'AWS EC2', 'AWS S3', 'AWS SQS', 'Docker', 'Jenkins', 'CI/CD', 'Pytest'],
+    items: ['Azure', 'Azure Service Bus', 'AWS (EC2, S3, SQS)', 'Docker', 'GitHub Actions', 'Jenkins', 'Azure DevOps', 'CI/CD', 'Git', 'OpenTelemetry'],
   },
   {
     group: 'AI',
     icon: 'brain',
-    items: ['Multi-agent workflows', 'GitHub Copilot agents', 'CrewAI', 'LangChain', 'Claude Code', 'MCP', 'RAG', 'Ollama', 'OpenAI / Claude / Gemini'],
+    items: ['LLMs (OpenAI, Claude, Gemini)', 'RAG', 'AI agents', 'Agentic AI', 'Prompt engineering', 'MCP', 'LangChain', 'CrewAI', 'Ollama', 'GitHub Copilot', 'Claude Code'],
   },
   {
     group: 'Architecture',
@@ -55,12 +55,12 @@ export const experience = [
   {
     period: 'Oct 2025 – Present',
     company: 'ISSTA',
-    role: 'Software Developer',
-    context: 'Flight and hotel booking platform, C#/.NET.',
+    role: 'Software Engineer',
+    context: 'Flight and hotel booking platform handling up to 21,000 orders a month. C#/.NET on Azure, in a team of 7.',
     achievements: [
       {
         title: 'Checkout reliability',
-        text: 'Cut flight and hotel checkout failures by more than half (18% → 9%, 11% → 4%) through root cause analysis of C#/.NET booking services.',
+        text: 'Drove checkout failures down by more than half (flights 18% → 9%, hotels 11% → 4%) through root cause analysis across distributed C#/.NET services and third-party supplier APIs, using OpenTelemetry observability to recover lost bookings.',
         details: [
           {
             type: 'p',
@@ -77,11 +77,15 @@ export const experience = [
       },
       {
         title: 'Book Now, Pay Later',
-        text: 'Built Book Now, Pay Later for travel bookings: deferred charges scheduled ahead of the trip, card verification through a J5 authorization hold, pay-later vouchers and a cancellation lock as the travel date approaches.',
+        text: 'Owned Book Now, Pay Later end to end, a new payment flow for flights and hotels used in 3,200+ orders: scheduled deferred charges, J5 card authorization holds, pay-later vouchers and a near-trip cancellation lock.',
+      },
+      {
+        title: 'Multi-room hotel booking',
+        text: 'Built multi-room hotel booking end to end: up to 3 rooms in one search, supplier searches run in parallel with Task.WhenAll, only hotels that can supply every room shown with one combined price, and one customer order with a supplier session per room and a single payment.',
       },
       {
         title: 'Multi-agent development workflow',
-        text: 'Built a multi-agent AI development workflow (plan → implement → review → PR) with approval gates, Beads task tracking and persistent context; now my primary way of shipping code.',
+        text: 'Engineered an agentic AI-assisted development workflow: a GitHub Copilot multi-agent system with MCP tools takes an Azure DevOps work item to a reviewed PR, with human-in-the-loop gates, Beads task tracking and context engineering.',
         details: [
           {
             type: 'flow',
@@ -105,7 +109,7 @@ export const experience = [
       },
       {
         title: 'Self-service hotel cancellation',
-        text: 'Designed self-service hotel cancellation as an event-driven saga on Azure Service Bus, with partial-failure handling and server-side validation, reducing support load.',
+        text: 'Architected and owned self-service hotel cancellation as a fault-tolerant event-driven saga on Azure Service Bus, moving 3,500+ cancellations from support calls to the website.',
         details: [
           {
             type: 'p',
@@ -130,15 +134,15 @@ export const experience = [
   {
     period: 'Jan 2025 – Oct 2025',
     company: 'Freelance',
-    role: 'Backend & AI Developer',
+    role: 'Software & AI Engineer',
     achievements: [
       {
-        title: 'Bill of Materials backend',
-        text: 'Architected a hybrid Bill of Materials backend with FastAPI, PostgreSQL and Neo4j, modeling multi-level component hierarchies as a graph alongside relational product data.',
+        title: 'RAG document Q&A',
+        text: 'Built a RAG proof of concept that answered questions over 100 PDF documents, grounded in the source: document chunking, Hugging Face embeddings, Qdrant vector search and OpenAI API answers.',
       },
       {
-        title: 'RAG document Q&A',
-        text: 'Engineered an end-to-end RAG document Q&A pipeline: PDF chunking, Hugging Face embeddings, Qdrant vector search and answers generated with the OpenAI API.',
+        title: 'Manufacturing backend',
+        text: 'Built a manufacturing backend that breaks every product into its full recipe of components and raw materials, choosing Neo4j for the product tree over deep SQL joins, with FastAPI and PostgreSQL for inventory.',
       },
       {
         title: 'Shipping certificates',
@@ -150,19 +154,19 @@ export const experience = [
     period: 'Sep 2021 – Sep 2024',
     company: 'Home365',
     role: 'Backend Developer',
-    context: 'Property-management platform managing up to 7,000 properties.',
+    context: 'Property management platform serving up to 7,000 properties. Java/Spring Boot on AWS, in a team of 7.',
     achievements: [
       {
         title: 'Core microservices',
-        text: 'Developed core REST microservices in Java, Spring Boot and Hibernate/JPA, and integrated third-party systems.',
+        text: 'Built core REST microservices in Java, Spring Boot and Hibernate/JPA, on AWS (EC2, SQS) with Elasticsearch.',
       },
       {
-        title: 'Bank data pipeline',
-        text: "Built a data pipeline (ETL) that extracts, transforms and securely transfers transaction data to the bank's SFTP servers in a bank-compliant CSV format.",
+        title: 'Bank payments pipeline',
+        text: "Built an ETL pipeline that sends transaction data to the bank's SFTP servers as CSV files, enabling ACH bank payments as a new payment method alongside Stripe.",
       },
       {
-        title: 'PDF generation service',
-        text: 'Designed a PDF generation service with Apache PDFBox and AWS S3 that fills templates with dynamic content and images.',
+        title: 'Document generation service',
+        text: 'Designed a document generation service with Apache PDFBox and AWS S3 that replaced DocuSign, filling templates with dynamic content and images into ready-to-send PDF documents for owners and tenants.',
       },
     ],
   },
